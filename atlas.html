@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UAE Travel Atlas | Daily Guide</title>
+  <meta name="description" content="Filterable master dataset of UAE destinations, beaches, desert camps, museums, outdoor hubs, and attractions with pricing, timing, and planning notes." />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">UT</div>
+        <div>
+          <div>UAE Travel Intelligence</div>
+          <small style="color: var(--muted);">Trusted field notes for every emirate</small>
+        </div>
+      </div>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="primary-navigation">Menu</button>
+      <nav id="primary-navigation" class="site-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="atlas.html" aria-current="page">Atlas</a>
+        <a href="experiences.html">Experiences</a>
+        <a href="dining.html">Dining</a>
+        <a href="stays.html">Stays</a>
+        <a href="planning.html">Planning</a>
+        <a href="itineraries.html">Itineraries</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrapper atlas-page">
+    <section class="hero page-hero card" aria-labelledby="atlas-title">
+      <div>
+        <h1 id="atlas-title">UAE Travel Atlas</h1>
+        <p>The master dataset of beach escapes, desert adventures, museums, wetlands, theme parks, and hidden oases across all seven emirates (and their exclaves). Every record includes pricing guidance, optimal timings, and critical notes sourced from official tourism boards and trusted field operators.</p>
+        <div class="stats" role="list">
+          <div class="stat" role="listitem"><strong><span data-total-places>0</span> curated entries</strong><br />Beaches, desert camps, mountains, parks, museums, theme hubs, and wildlife reserves.</div>
+          <div class="stat" role="listitem"><strong>Actionable filters</strong><br />Slice by emirate, experience theme, budget tier, or travel month to shortlist quickly.</div>
+          <div class="stat" role="listitem"><strong>Verification links</strong><br />Each card references pricing sources so you can double-check seasonal updates.</div>
+        </div>
+      </div>
+      <div class="banner checklist-card">
+        <strong>Fast shortlist ideas</strong>
+        <ul class="checklist">
+          <li>Use <span class="highlight">Budget</span> to surface free beaches or AED &lt;100 cultural hits.</li>
+          <li>Toggle <span class="highlight">Theme</span> for desert nights, high-adrenaline mountains, or indoor summer picks.</li>
+          <li>Select a <span class="highlight">Month</span> to match seasonal weather and opening windows.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card filter-panel" aria-labelledby="filter-title">
+      <div class="filter-header">
+        <h2 id="filter-title">Filter the atlas</h2>
+        <p id="filter-help">Tap a chip to lock a filter. Combine multiple filters and refine using search or month selection.</p>
+      </div>
+      <div class="filter-grid" role="group" aria-describedby="filter-help">
+        <div class="filter-group" data-filter="emirate">
+          <span class="filter-label">Emirate</span>
+          <div class="chip-row" data-chip-row="emirate"></div>
+        </div>
+        <div class="filter-group" data-filter="theme">
+          <span class="filter-label">Theme</span>
+          <div class="chip-row" data-chip-row="theme"></div>
+        </div>
+        <div class="filter-group" data-filter="budget">
+          <span class="filter-label">Budget</span>
+          <div class="chip-row" data-chip-row="budget"></div>
+        </div>
+        <div class="filter-group" data-filter="month">
+          <span class="filter-label">Ideal Month</span>
+          <select class="filter-select" data-control="month">
+            <option value="all">Any month</option>
+          </select>
+        </div>
+        <div class="filter-group" data-filter="search">
+          <span class="filter-label">Search</span>
+          <input type="search" class="filter-search" placeholder="Search by name, notes, or area…" data-control="search" />
+        </div>
+      </div>
+      <div class="filter-actions">
+        <span class="result-meta" data-results-count>Showing 0 experiences</span>
+        <button type="button" class="reset-button" data-reset>Reset filters</button>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="results-title">
+      <div class="results-header">
+        <h2 id="results-title">Atlas results</h2>
+        <div class="results-info">
+          <span data-active-filters></span>
+        </div>
+      </div>
+      <div class="place-grid" data-place-list></div>
+      <p class="results-footnote" id="atlas-footnote">All pricing is indicative; verify live rates with the linked source before travelling. Desert and marine experiences are weather dependent—operators may reschedule for safety.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    Updated: 02 Sep 2025 – Coverage: UAE emirates & exclaves – Cross-check timings before departure.
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/data/uae-places.js" defer></script>
+  <script src="assets/js/atlas.js" defer></script>
+</body>
+</html>
